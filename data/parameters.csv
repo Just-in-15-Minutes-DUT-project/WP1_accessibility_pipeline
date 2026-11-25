@@ -1,0 +1,6 @@
+name;name_full;epsg;grid_resolution;osm_file;height;width
+Grenoble;Grenoble intercommunal association (France);2154;100;rhone-alpes-250101;6;10
+Sabadell;Sabadell (Spain);25831;100;cataluna-latest;8;12
+Malmo;Malmo (Sweden);3006;100;scania-251014;8;12
+Bodrum;Bodrum (Turkiye);5253;100;bodrum-251021;8;12
+Oslo;Oslo (Norway);25832;100;oslo-251216;8;12
