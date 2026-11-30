@@ -34,6 +34,7 @@ source("R/1_pre_process_osm_data.R")
 
       ### Module 2: Snapping of origins to the road network ----
 source("R/2_snap_origins_to_network.R")
+source("R/2alt_no_snapping.R")
 
       ### Module 3: Creation of OD matrices ----
 source("R/3.a_create_OD_matrices_by_foot.R")
@@ -84,9 +85,12 @@ params <- get_speed(km_foot, km_bike)
  
  # Full pipeline
  # run_pipeline(cities, params)
+
+ # Full pipeline with no snapping
+ run_pipeline(cities, params, modules = c("1", "2alt", "3a","3b", "4", "5", "6a", "6b", "6c"))
  
  # Routing + indicators only
- run_pipeline(cities, params, modules = c("3a","3b", "4", "5", "6a", "6b", "6c"))
+ #run_pipeline(cities, params, modules = c("3a","3b", "4", "5", "6a", "6b", "6c"))
  
  # # Re-run maps only
  # run_pipeline(cities, params, modules = c("6a", "6b", "6c"))

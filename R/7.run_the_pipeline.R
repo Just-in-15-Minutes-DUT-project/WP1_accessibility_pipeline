@@ -50,6 +50,10 @@ run_pipeline <- function(
     cli::cli_h2("Module 2 · Snapping")
     results$module_2 <- map(cities, lets_snap)
     names(results$module_2) <- cities
+  } else if (run("2alt")) {
+    cli::cli_h2("Module 2 · No Snapping")
+    results$module_2 <- map(cities, lets_not_snap)
+    names(results$module_2) <- cities
   }
   
   # -- 3a. Routing on foot ---------------------------------------------------
